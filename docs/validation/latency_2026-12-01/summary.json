@@ -1,0 +1,244 @@
+{
+  "kind": "offline_engineering_baseline",
+  "transport": "real HTTP over loopback TCP",
+  "real": [
+    "AgentService",
+    "LangGraph",
+    "SQLite checkpoints",
+    "FAISS",
+    "igraph",
+    "HTTP worker"
+  ],
+  "scripted": [
+    "LLM",
+    "embedding encoder",
+    "tiny legal corpus",
+    "byte tokenizer"
+  ],
+  "poll_interval_ms": 50,
+  "cold": {
+    "case": "cold-process-first-run",
+    "run_id": "bb9d40c126cf4033a69052cf982b508c",
+    "status": "succeeded",
+    "error": null,
+    "http_ack_ms": 32.00109999988854,
+    "client_e2e_ms": 7274.056999999971,
+    "server_e2e_ms": 7231.482744216919,
+    "queue_ms": 397.5095748901367,
+    "execution_ms": 6831.637859344482,
+    "usage": {
+      "model_calls": 4,
+      "node_steps": 10,
+      "text_tokens": 12133
+    }
+  },
+  "scheduler": {
+    "max_parallel_tasks": 2,
+    "max_running_runs": 2,
+    "remote_model_slots": 4,
+    "local_model_slots": 1,
+    "encoder_slots": 1,
+    "tool_slots": 1,
+    "max_waiters": 64,
+    "model_cache_entries": 2,
+    "lock_path": ".runtime/resources"
+  },
+  "summaries": [
+    {
+      "concurrency": 1,
+      "requests": 24,
+      "statuses": {
+        "succeeded": 24
+      },
+      "elapsed_seconds": 51.53262670000004,
+      "requests_per_second": 0.4657243679759872,
+      "process_cpu_seconds": 2.046875,
+      "client_e2e_ms": {
+        "n": 24,
+        "p50": 2119.1987500000096,
+        "p95": 2262.6893750000304,
+        "mean": 2141.683474999984
+      },
+      "server_e2e_ms": {
+        "n": 24,
+        "p50": 2091.856837272644,
+        "p95": 2236.532759666443,
+        "mean": 2106.5661311149597
+      },
+      "http_ack_ms": {
+        "n": 24,
+        "p50": 14.500300000065636,
+        "p95": 18.121115000002415,
+        "mean": 15.340649999998845
+      },
+      "queue_ms": {
+        "n": 24,
+        "p50": 487.34450340270996,
+        "p95": 510.8848214149475,
+        "mean": 485.29988527297974
+      },
+      "execution_ms": {
+        "n": 24,
+        "p50": 1603.164553642273,
+        "p95": 1757.6016783714292,
+        "mean": 1619.8040346304576
+      }
+    },
+    {
+      "concurrency": 2,
+      "requests": 24,
+      "statuses": {
+        "succeeded": 24
+      },
+      "elapsed_seconds": 33.63183609999999,
+      "requests_per_second": 0.7136095670970521,
+      "process_cpu_seconds": 1.09375,
+      "client_e2e_ms": {
+        "n": 24,
+        "p50": 2715.5535499999814,
+        "p95": 3463.4770000000453,
+        "mean": 2776.0903416666683
+      },
+      "server_e2e_ms": {
+        "n": 24,
+        "p50": 2672.801375389099,
+        "p95": 3412.0209932327266,
+        "mean": 2734.7775598367057
+      },
+      "http_ack_ms": {
+        "n": 24,
+        "p50": 17.590450000000146,
+        "p95": 38.10136500003978,
+        "mean": 25.13905000001652
+      },
+      "queue_ms": {
+        "n": 24,
+        "p50": 515.2487754821777,
+        "p95": 907.1634411811827,
+        "mean": 624.8039801915487
+      },
+      "execution_ms": {
+        "n": 24,
+        "p50": 2133.0593824386597,
+        "p95": 2512.2040629386897,
+        "mean": 2099.7128089269004
+      }
+    },
+    {
+      "concurrency": 4,
+      "requests": 24,
+      "statuses": {
+        "succeeded": 24
+      },
+      "elapsed_seconds": 34.55655290000004,
+      "requests_per_second": 0.6945137169627811,
+      "process_cpu_seconds": 0.6875,
+      "client_e2e_ms": {
+        "n": 24,
+        "p50": 5568.098900000052,
+        "p95": 6307.496529999963,
+        "mean": 5509.719829166679
+      },
+      "server_e2e_ms": {
+        "n": 24,
+        "p50": 5540.273904800415,
+        "p95": 6246.427965164185,
+        "mean": 5474.359800418218
+      },
+      "http_ack_ms": {
+        "n": 24,
+        "p50": 19.54900000004045,
+        "p95": 51.61574999996785,
+        "mean": 24.55066250000944
+      },
+      "queue_ms": {
+        "n": 24,
+        "p50": 3359.7681522369385,
+        "p95": 3951.785111427307,
+        "mean": 3199.587325255076
+      },
+      "execution_ms": {
+        "n": 24,
+        "p50": 2224.9433994293213,
+        "p95": 2766.173672676086,
+        "mean": 2267.651150623957
+      }
+    },
+    {
+      "concurrency": 8,
+      "requests": 24,
+      "statuses": {
+        "succeeded": 24
+      },
+      "elapsed_seconds": 35.53711580000004,
+      "requests_per_second": 0.6753502488797916,
+      "process_cpu_seconds": 1.125,
+      "client_e2e_ms": {
+        "n": 24,
+        "p50": 11550.36535000005,
+        "p95": 12589.63441999998,
+        "mean": 10424.863925000001
+      },
+      "server_e2e_ms": {
+        "n": 24,
+        "p50": 11514.558553695679,
+        "p95": 12535.06305217743,
+        "mean": 10378.911644220352
+      },
+      "http_ack_ms": {
+        "n": 24,
+        "p50": 31.82490000000371,
+        "p95": 74.55722499999521,
+        "mean": 37.396120833330805
+      },
+      "queue_ms": {
+        "n": 24,
+        "p50": 9104.544520378113,
+        "p95": 10237.775683403015,
+        "mean": 8055.8536251386
+      },
+      "execution_ms": {
+        "n": 24,
+        "p50": 2260.447859764099,
+        "p95": 3021.781039237976,
+        "mean": 2306.440790494283
+      }
+    }
+  ],
+  "tool_ms": {
+    "llm.complete": {
+      "n": 396,
+      "p50": 104.52949999995553,
+      "p95": 199.4795250000152,
+      "mean": 116.30100126262558
+    },
+    "retrieval": {
+      "n": 198,
+      "p50": 76.99445000002925,
+      "p95": 146.75454000003458,
+      "mean": 108.55310656565527
+    },
+    "task.execute": {
+      "n": 198,
+      "p50": 312.0401999999558,
+      "p95": 481.22957000001605,
+      "mean": 348.27623232322964
+    }
+  },
+  "resource_wait_ms": {
+    "model.remote:https://api.deepseek.com": {
+      "n": 396,
+      "p50": 22.573499999964497,
+      "p95": 60.750474999991866,
+      "mean": 27.838642424242
+    },
+    "encoder:cuda": {
+      "n": 198,
+      "p50": 21.883400000035635,
+      "p95": 64.34564999996714,
+      "mean": 28.364835353540176
+    }
+  },
+  "model_calls": 396,
+  "errors": []
+}

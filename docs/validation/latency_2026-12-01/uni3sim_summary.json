@@ -1,0 +1,75 @@
+{
+  "performance_timing_status": "unsupported_a800_analytical_launch",
+  "model_compute_dtype": "bf16",
+  "hardware_ids": [
+    "nvidia_a800"
+  ],
+  "backend": "conformance",
+  "deployment": "colocated",
+  "prediction_method": "roofline",
+  "num_steps": 4,
+  "simulation_wall_time_s": 3.280973455999998,
+  "process_peak_rss_bytes": 159625216,
+  "workload_hash": "49fb4b2cdf97fb85577155b70e8da27785121f30e4cce7bb5b6ae54bbc4e45c5",
+  "upstream_commit": "ec4c797f3009f918b21df66555118e39430b8e46",
+  "conformance_run_summary": {
+    "cells": [
+      {
+        "cell_id": "conformance",
+        "command_manifest": "/mnt/d/project(now)/outputs/latency-20261201/uni3sim/experiment_logs/serving/project-latency-smoke/conformance/command_manifest.json",
+        "interactive_report": {
+          "activity_availability": "unavailable",
+          "activity_scope": "compact projection; activity intervals unavailable; logical device call counts only, Host event count unavailable",
+          "aggregate_interval_s": [
+            0.0,
+            0.0180643745344959
+          ],
+          "cost_receipt_path": "/mnt/d/project(now)/outputs/latency-20261201/uni3sim/experiment_logs/serving/project-latency-smoke/conformance/result.report.json",
+          "data_bytes": 1549677,
+          "data_path": "/mnt/d/project(now)/outputs/latency-20261201/uni3sim/experiment_logs/serving/project-latency-smoke/conformance/result.visualization.json",
+          "detail_compressed_bytes": 0,
+          "detail_events": 0,
+          "detail_interval_s": null,
+          "detail_intervals_s": [],
+          "detail_steps": 0,
+          "detailed_requests": 0,
+          "detailed_steps": 0,
+          "html_bytes": 379618,
+          "link_interval_availability": "unavailable",
+          "max_detail_events": 0,
+          "max_transfer_metadata": 1024,
+          "omitted_detail_events": 2052,
+          "page_generation_s": 0.039202131000024565,
+          "path": "/mnt/d/project(now)/outputs/latency-20261201/uni3sim/experiment_logs/serving/project-latency-smoke/conformance/result.html",
+          "render_costs": {
+            "html_write_s": 0.004616663000007293,
+            "overview_compression_s": 0.011855771999989884,
+            "projection_json_write_s": 0.016332030999990366,
+            "renderer_wall_s": 0.038342364000016005,
+            "scope": "renderer includes projection, compression, embedded chunk reads, HTML and JSON writes; recording is separate"
+          },
+          "resource_recording_s": 0.07923732999998379,
+          "resource_scope": "all completed steps; per-step uniform demand; activity intervals unavailable in compact projection",
+          "selection": "compact summary; no operator details",
+          "total_events": 2052,
+          "total_requests": 2,
+          "total_steps": 4,
+          "transfer_detail_availability": "unavailable",
+          "transfer_event_scope": "retained operator/Host details; compact mode retains metadata only",
+          "transfer_events": 0,
+          "transfer_metadata_count": 0,
+          "transfer_metadata_omitted": 0,
+          "transfer_metadata_retained": 0
+        },
+        "output": "/mnt/d/project(now)/outputs/latency-20261201/uni3sim/experiment_logs/serving/project-latency-smoke/conformance/result.json",
+        "status": "success"
+      }
+    ],
+    "manifest": "configs/evaluation/experiments/cpu_qwen3_conformance_example.json",
+    "manifest_sha256": "f7aa3c54f66d443ddfaad955e6b6cb68b4464c2b5f561e27f74d35b6ba7fe474",
+    "mode": "cpu_run",
+    "run_dir": "/mnt/d/project(now)/outputs/latency-20261201/uni3sim/experiment_logs/serving/project-latency-smoke",
+    "status": "success",
+    "version": 9
+  }
+}

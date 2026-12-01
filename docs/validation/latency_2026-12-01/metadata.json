@@ -1,0 +1,32 @@
+{
+  "completed_at_utc": "2026-12-01T01:37:39.285749+00:00",
+  "started_at_utc": "2026-12-01T01:28:32+00:00",
+  "project_git_head": "f8a8d877137c12e899abf6bb0a078126fb2f507c",
+  "project_dirty_diff_sha256": "cc57117a59c12f851dbaa526deaf3d8d1fd156915a05b5fa49afe3f85f8dcdbc",
+  "uni3sim_archive_commit": "ec4c797f3009f918b21df66555118e39430b8e46",
+  "uni3sim_archive_sha256": "008429301f84e9a57c7d416967875a4ef25bca05c485425849abb53979081a29",
+  "python": "3.13.9",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "real_model_executed": false,
+  "runtime_steady_requests": 96,
+  "runtime_total_with_cold_and_warmup": 99,
+  "runtime_transport": "loopback HTTP TCP; 50ms status polling; actual workflow/storage/search; scripted model/encoder/corpus",
+  "uni3sim_exit_code": 0,
+  "uni3sim_performance_timing_status": "unsupported_a800_analytical_launch",
+  "uni3sim_simulation_wall_time_seconds": 3.280973455999998,
+  "uni3sim_simulator_peak_rss_bytes": 159625216,
+  "uni3sim_output_scope": "official two-request, four-input-token/four-output-token Qwen3-4B/A800 CPU conformance example",
+  "memory_sample": "Project-process memory sampling unavailable; WMI access denied. GPU memory snapshot belongs to overall desktop activity.",
+  "setup_notes": [
+    "git clone timed out; immutable source archive succeeded",
+    "WSL ensurepip unavailable; separate Linux wheels used via PYTHONPATH",
+    "pinned ProtoBridge source and license retrieved; SHA256 both match upstream provenance",
+    "runner requires run directory below experiment_logs"
+  ],
+  "production_prerequisites_missing": [
+    "DEEPSEEK_API_KEY",
+    "knowledge database .memory/rag.sqlite",
+    "FlagEmbedding",
+    "vllm"
+  ]
+}
